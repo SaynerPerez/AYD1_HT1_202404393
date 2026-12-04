@@ -10,7 +10,7 @@ def obtener_informacion():
     return jsonify({
         "nombre": "Sayner Daniel Pérez Fuentes",
         "carnet": "202404393",
-        "cancion_favorita": "Qué Pasaría... - Rauw Alejandro y Bad Bunny",
+        "album_favorito": "Cosa Nuestra - Rauw Alejandro",
     }), 200
 
 
